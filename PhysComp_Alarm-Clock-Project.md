@@ -38,7 +38,7 @@ The server was run on the Raspberry Pi and the client was run on a computer. Onc
     import random
     
      
-    HOST = '128.237.253.177'   # Server IP or Hostname
+    HOST = 'xxx.xxx.xxx.xxx'   # Server IP or Hostname
     PORT = 12345    # Pick an open Port (1000+ recommended), must match the client sport
     s = socket.socket(socket.AF_INET, socket.SOCK_STREAM)
     print 'Socket created'
@@ -88,7 +88,7 @@ The server was run on the Raspberry Pi and the client was run on a computer. Onc
     import socket
     
     
-    HOST = '128.237.253.177'   # Enter IP or Hostname of your server
+    HOST = 'xxx.xxx.xxx.xxx'   # Enter IP or Hostname of your server
     PORT = 12345    # Pick an open Port (1000+ recommended), must match the server port
     s = socket.socket(socket.AF_INET, socket.SOCK_STREAM)
     s.connect((HOST,PORT))
